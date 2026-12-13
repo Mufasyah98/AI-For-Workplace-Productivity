@@ -1,3 +1,5 @@
+# [Click here for training materials](https://mufasyah-my.sharepoint.com/:f:/p/fakhrulsyahmi/IgB_sKzZ5qI5QJVt8HM8fAiLAVKPPo6L0KIDpMGbKppZ3FQ?e=ChWGV10)
+
 # AI-Powered Workplace Productivity Training: delivery pack
 
 | Folder | Contents |
