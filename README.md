@@ -1,3 +1,12 @@
+
+First Prompt:
+
+Create a workflow that triggers when a user submits a response to my Google Form. Send me a direct message in Google Chat containing the submission details and two interactive buttons: 'Approve' and 'Reject'. If I click 'Approve', send an approval confirmation email via Gmail to the submitter's email address from the form. If I click 'Reject', send a rejection notification email via Gmail to the submitter instead. Also, log the final approval status in the linked Google Sheet.
+
+Second Prompt:
+
+Build an automated approval flow triggered on Google Form submission. Send an email to my Gmail with the form details and interactive 'Approve' and 'Reject' action buttons. When I select 'Approve', automatically send an approval email to the user who submitted the form. When I select 'Reject', automatically send a rejection email to the submitter. Update the corresponding row in the Google Sheet with the decision
+
 # [Click here for training materials](https://mufasyah-my.sharepoint.com/:f:/p/fakhrulsyahmi/IgB_sKzZ5qI5QJVt8HM8fAiLAVKPPo6L0KIDpMGbKppZ3FQ?e=ChWGV10)
 
 # AI-Powered Workplace Productivity Training: delivery pack
